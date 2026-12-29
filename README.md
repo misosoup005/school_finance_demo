@@ -10,6 +10,14 @@ The application centralizes school financial operations into a single interface,
 
 The demonstration operates under the fictional institution **Alderwick Academy**.
 
+## Screenshots
+
+[![Dashboard showing income, expenses, fee collection and overdue payment alerts](docs/screenshots/dashboard.png)](docs/screenshots/dashboard.png)
+
+| Student fees and balances | Ledger and transaction details |
+| --- | --- |
+| [![Student list with tuition payments, discounts and outstanding fees](docs/screenshots/students.png)](docs/screenshots/students.png) | [![Monthly ledger with a selected transfer between two accounts](docs/screenshots/ledger.png)](docs/screenshots/ledger.png) |
+
 ## Features
 
 - **Financial Dashboard** — Overview of financial activity, income, expenses, and outstanding balances.
