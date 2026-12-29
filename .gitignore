@@ -1,0 +1,46 @@
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+key.properties
+credentials.json
+service-account*.json
+secrets/
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.bak
+backups/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System and temporary files
+.DS_Store
+*.log
+*.tmp
+*.swp
+
+# Exported financial records
+*.xlsx
+*.csv
+school-finance-backup-*.json
+school-finance-before-*.json
